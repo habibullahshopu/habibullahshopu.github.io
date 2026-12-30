@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+    <defs>
+        <linearGradient id="bg"
+            x1="0" y1="0" x2="1" y2="1">
+
+            <stop offset="0%"
+                stop-color="#172638"/>
+
+            <stop offset="100%"
+                stop-color="#080b12"/>
+
+        </linearGradient>
+    </defs>
+
+    <rect width="64"
+          height="64"
+          rx="15"
+          fill="url(#bg)"/>
+
+    <rect x="1" y="1"
+          width="62" height="62"
+          rx="14"
+          fill="none"
+          stroke="#4ed7ed"
+          stroke-width="2"/>
+
+    <text x="32"
+          y="41"
+          text-anchor="middle"
+          font-size="27"
+          font-weight="700"
+          font-family="Arial, sans-serif"
+          fill="#ffffff">HS</text>
+
+    <circle cx="52" cy="48"
+            r="4"
+            fill="#4ed7ed"/>
+
+</svg>
